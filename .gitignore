@@ -1,0 +1,11 @@
+build/
+.idea/
+.vscode/
+.gradle/
+*.iml
+*.class
+*.jar
+*.zip
+*.tar
+*.gz
+.DS_Store
